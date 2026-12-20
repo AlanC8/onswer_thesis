@@ -164,5 +164,3 @@ We presented the design of an LLM sales agent organised around two components: a
 3. Jina AI. "jina-clip-v2" multilingual multimodal embeddings. (dense encoder)
 4. Qdrant documentation: multivector search, quantisation and payload filtering.
 5. BullMQ documentation: Redis-based job queues.
-
-> Before publishing, check items 3 to 5 against the official sources and add the exact titles, authors and links you used. Items 2 and 2a were checked against the paper text and the arXiv abstract page. Confirm which exact checkpoint you run (`vidore/colqwen2-v1.0`): the 86.6 figure above is for the ColQwen2-VL variant in the ColPali paper's ablation and may not equal that released checkpoint's score on ViDoRe.
